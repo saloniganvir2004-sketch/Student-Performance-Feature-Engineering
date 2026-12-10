@@ -1,6 +1,8 @@
-numpy
+streamlit
 pandas
-matplotlib
-seaborn
-kaggle
+numpy
 scikit-learn
+scipy
+plotly
+requests
+pytest

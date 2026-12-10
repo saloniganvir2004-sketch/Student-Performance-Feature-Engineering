@@ -3,3 +3,8 @@ kaggle.json
 __pycache__/
 .ipynb_checkpoints/
 **/datasets/
+.venv/
+__pycache__/
+.pytest_cache/
+*.csv
+.DS_Store
